@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function data()
+        {
+            var a=document.getElementById("n1").value;
+            var b=document.getElementById("n2").value;
+            var c=document.getElementById("n3").value;
+            var d=document.getElementById("n4").value;
+            if(a==""||b==""||c==""||a=="")
+            {
+                alert("all fields are mandatory");
+                return false;
+            }
+            else if(b.length<10 ||b.length>10)
+            {
+                alert("length should be 10");
+                return false;
+            }
+            else if(isNaN(b))
+            {
+                alert("enter number");
+                return false;
+            }
+
+        }
+    </script>
+    <center>
+    <form onsubmit="return data()" action="submit.html" bgcolor="grey">
+    <h1 ><font color="red"><font size="80px">Login Form</font></font></h1><br><br>
+    <fieldset><br><br>
+        <label> User Name:</label>
+        <input type="text" placeholder="Enter your username" id="n1"><br><br>
+        <label> Contact:</label>
+        <input type="digit" placeholder="Enter your contact" id="n2"><br><br>
+        <label> Email:</label>
+        <input type="email" placeholder="Enter your email" id="n3"><br><br>
+        <label>Password:</label>
+        <input type="Password"placeholder="Enter your password" id="n4"><br><br>
+        
+        <input type="checkbox" id="remember" name="Remember me" value="Remember me">
+        <label for="remember">Remember me</label><br>
+        <button bgcolor="green">Submit</button><br><br></center></fieldset></form>
+        <video>
+            
+        </video>
+</body>
+</html>

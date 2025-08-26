@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <hi>Hello this is async await project</hi>
+    <button id="stop">stop</button>
+</body>
+<script>
+    setTimeout(function(){
+        console.log("ESH concept");
+    },2000)
+    document.querySelector('h1').innerHtml="Javascript";
+    const changeText=function(){
+        document.querySelector('hi').innerHtml="React";
+    }
+    const changeTextTimeout=setTimeout(changeText,2000)
+    document.querySelector('#stop').addEventListener('click',function(){
+    cleanTimeout(changeTextTimeout)
+    console.log('stopped');
+});
+</script>
+</html>
